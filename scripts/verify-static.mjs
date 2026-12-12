@@ -34,6 +34,8 @@ const requiredFiles = [
   "public/assets/lithobreak-icon.png",
   "public/assets/racecards-tabletop-layout.jpg",
   "public/assets/racecards-icon.png",
+  "public/assets/parkour-racers-harbor-rush.webp",
+  "public/assets/parkour-racers-icon.png",
   "public/favicon.svg",
   "public/robots.txt",
   "public/sitemap.xml",
@@ -94,6 +96,10 @@ if (site.links.lithobreak !== "https://www.lithobreak.com/" || site.links.raceCa
 if (site.links.discord !== "https://discord.gg/ckftPfH") {
   fail("Discord link must point to the verified Tau Ceti Labs invite");
 }
+const parkourRacers = site.projects.find((project) => project.name === "Parkour Racers");
+if (parkourRacers?.url !== "https://www.parkourracers.com/") {
+  fail("Parkour Racers project card must point to https://www.parkourracers.com/");
+}
 if (!site.analytics.enabled || site.analytics.provider !== "google" || site.analytics.measurementId !== "G-YNN4P3GZR5") {
   fail("Google Analytics must be enabled with the Tau Ceti Labs measurement ID");
 }
@@ -113,7 +119,7 @@ const allText = `${JSON.stringify(site)}\n${home}\n${about}\n${press}\n${privacy
 for (const phrase of [
   "Play with Science",
   "Games from the far workbench",
-  "Two active specimens on the bench",
+  "On the workbench",
   "taucetilabs_general_updates",
   "Phase 2",
   "company hub"
