@@ -45,6 +45,16 @@
       "url": "https://www.race.cards/",
       "cta": "Visit RaceCards",
       "event": "open_racecards"
+    },
+    {
+      "name": "Parkour Racers",
+      "status": "Stunt-driving game in development",
+      "summary": "Explore Harbour Island, launch across rooftops, and chase your best time through wall rides and corkscrews.",
+      "image": "/assets/parkour-racers-harbor-rush.webp",
+      "icon": "/assets/parkour-racers-icon.png",
+      "url": "https://www.parkourracers.com/",
+      "cta": "Visit Parkour Racers",
+      "event": "open_parkour_racers"
     }
   ],
   "principles": [
