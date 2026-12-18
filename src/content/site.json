@@ -49,9 +49,10 @@
     {
       "name": "Parkour Racers",
       "status": "Stunt-driving game in development",
-      "summary": "Explore Harbour Island, launch across rooftops, and chase your best time through wall rides and corkscrews.",
-      "image": "/assets/parkour-racers-harbor-rush.webp",
-      "icon": "/assets/parkour-racers-icon.png",
+      "summary": "Explore Harbor Island, launch across rooftops, and chase your best time through wall rides and corkscrews.",
+      "image": "/assets/parkour-racers-one-more-run.webp",
+      "imageAlt": "A yellow car leaps between shipping containers above a white coupe.",
+      "icon": "/assets/parkour-racers-corkscrew.webp",
       "url": "https://www.parkourracers.com/",
       "cta": "Visit Parkour Racers",
       "event": "open_parkour_racers"
