@@ -31,7 +31,7 @@ import site from "../content/site.json";
       <div class="project-grid">
         {site.projects.map((project) => (
           <article class="project-card">
-            <img class="project-image" src={project.image} alt={`${project.name} project artwork.`} />
+            <img class="project-image" src={project.image} alt={project.imageAlt ?? `${project.name} project artwork.`} />
             <div class="project-body">
               <div class="project-title">
                 <img src={project.icon} alt="" />

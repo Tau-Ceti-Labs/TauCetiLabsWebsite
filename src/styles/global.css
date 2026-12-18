@@ -367,7 +367,7 @@ h3 {
   z-index: 1;
   top: 14px;
   left: -22px;
-  width: 148px;
+  width: min(148px, 42%);
   height: 30px;
   background: var(--lab-tape);
   transform: rotate(-12deg);
